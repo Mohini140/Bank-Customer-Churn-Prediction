@@ -3,8 +3,7 @@ import streamlit as st
 import pandas as pd
 import joblib
 
-
-model = joblib.load("bank_churn_model.pkl.gz")
+model = joblib.load("bank_churn_model.pkl")
 
 st.title("Bank Customer Churn Prediction")
 
