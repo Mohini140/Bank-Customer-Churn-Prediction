@@ -3,7 +3,6 @@ import pandas as pd
 import joblib
 
 model = joblib.load("bank_churn_model.pkl.gz")
-
 st.title("Bank Customer Churn Prediction")
 
 st.write("Predict whether a customer will leave the bank.")
